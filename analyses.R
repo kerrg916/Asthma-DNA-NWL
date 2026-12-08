@@ -298,7 +298,6 @@ love.plot(bb, threshold=0.1, abs=T) # looks good
 
 
 dta %>%
-  filter(iptw<2) %>%
   ggplot(aes(iptw99, fill=Mode)) +
   geom_density()
 
